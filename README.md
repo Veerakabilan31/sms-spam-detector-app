@@ -1,6 +1,6 @@
 # SMS Spam Detector (Live App)
 
-**[Try the live app](your-app-link-here)**
+**[Try the live app](https://veera-spam-detector.streamlit.app/)**
 
 A web app that checks whether an SMS message looks like spam, built with Streamlit and scikit-learn.
 
